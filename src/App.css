@@ -1,0 +1,129 @@
+/* ================= GLOBAL APP ================= */
+
+/* Fondo azul claro en toda la página */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #add8e6; /* azul claro */
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Contenedor principal */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 5rem;
+}
+
+/* Botones arriba y centrados */
+.buttons {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%); /* centra el grupo completo */
+  display: flex;
+  gap: 2rem; /* espacio entre botones */
+}
+
+/* Estilo de los botones */
+.btn {
+  background-color: white;
+  color: #333;
+  font-weight: bold;
+  padding: 1rem 2rem;   /* 👉 más grandes */
+  font-size: 1.1rem;    /* 👉 texto más grande */
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.08);
+}
+
+/* Área de contenido */
+.content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.3);
+  width: 70%;
+  min-height: 60vh;
+  margin-top: 6rem; /* deja espacio debajo de los botones */
+  text-align: center;
+}
+
+/* ================= GALLERY (Inserts) ================= */
+
+.inserts-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.gallery-img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* Reusamos la clase .buttons de arriba para los botones de paginación */
+.buttons button {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #4da6ff;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.buttons button:hover {
+  background: #1a75ff;
+}
+
+.buttons button:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Modal para imagen grande */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+}

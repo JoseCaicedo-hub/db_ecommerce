@@ -1,0 +1,63 @@
+.home-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 0.5rem;
+}
+
+.slogan {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.card h2 {
+  color: #00509e;
+  margin-bottom: 0.8rem;
+}
+
+.card p {
+  color: #333;
+  line-height: 1.5;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card ul li {
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+}
+
+.sub-list {
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.mer-img {
+  max-width: 100%;
+  margin-top: 1rem;
+  border-radius: 8px;
+}

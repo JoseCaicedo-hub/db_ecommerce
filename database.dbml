@@ -1,0 +1,46 @@
+Table afiiacion {
+  id int [pk, increment]
+  cliente_id int
+  parqueadero_id int
+}
+
+Table cliente {
+  id int [pk, increment]
+  nombre varchar
+  email varchar
+}
+
+Table metodo_pago {
+  id int [pk, increment]
+  cliente_id int
+  tipo varchar
+  numero_tarjeta varchar
+}
+
+Table parqueadero {
+  id int [pk, increment]
+  nombre varchar
+  direccion varchar
+}
+
+Table parqueo {
+  id int [pk, increment]
+  cliente_id int
+  plaz-id int
+  hora_entrada datetime
+  hora_salida datetime
+}
+
+Table plaza {
+  id int [pk, increment]
+  parqueadero_id int
+  numero varchar
+  estado varchar
+}
+
+Ref: afiiacion.cliente_id > cliente.id
+Ref: afiiacion.parqueadero_id > parqueadero.id
+Ref: metodo_pago.cliente_id > cliente.id
+Ref: parqueo.cliente_id > cliente.id
+Ref: parqueo.plaz-id > plaza.id
+Ref: plaza.parqueadero_id > parqueadero.id
